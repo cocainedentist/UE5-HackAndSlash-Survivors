@@ -79,5 +79,5 @@ Content/HackAndSlash
  
 - 몬스터: Monster For Survival Game (Fab)
 - 플레이어 캐릭터: RPG Hero Squad (Fab)
-- 무기 이펙트: Knife Light (출처 기입)
+- 무기 이펙트: Knife Light (Fab)
  
